@@ -25,6 +25,7 @@ alias kl='stern'
 alias v='vnc-mon.sh'
 alias gstack='stack --resolver global'
 alias nix='TERM=xterm nix'
+alias gl='glab </dev/null'
 
 PATH=$HOME/.local/bin:$HOME/tools/bin:$PATH
 export TMPDIR=$HOME/scratch
