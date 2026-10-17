@@ -16,6 +16,9 @@
   ];
 
   programs.slock.enable = true;
-  programs.command-not-found.enable = true;
+  programs.command-not-found = {
+    enable = true;
+    dbPath = /nix/var/nix/profiles/per-user/root/channels/nixos/programs.sqlite;
+  };
 
 }
