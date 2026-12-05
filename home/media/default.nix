@@ -1,5 +1,8 @@
 { config, pkgs, ... }:
 
+let
+  unstable = import <unstable> { };
+in
 {
   home.packages = [
     pkgs.vlc
@@ -13,6 +16,8 @@
     pkgs.ghostscript
     pkgs.poppler-utils
     pkgs.evince
+    pkgs.xdotool
+    unstable.handy
   ];
 
   programs.mpv = {
